@@ -1,41 +1,36 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=Hey%2C+I'm+Ayyoub+%F0%9F%91%8B;Digital+Twins+%7C+VR%2FAR+%7C+AI" alt="Typing SVG" />
-
-<br/>
-
-[![School](https://img.shields.io/badge/🎓_ENIB-5th_Year_Software_Engineering-58A6FF?style=for-the-badge&labelColor=1a1b27)](https://www.enib.fr/)
-[![Work](https://img.shields.io/badge/🧪_CEA--List-Digital_Twins_·_Omniverse-76B900?style=for-the-badge&labelColor=1a1b27)](https://www.cea.fr/)
-[![Location](https://img.shields.io/badge/📍_Paris-France-white?style=for-the-badge&labelColor=1a1b27)]()
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/-Ayyoub_Boulahri-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayyoub-boulahri-4655141b9/)
-[![Gmail](https://img.shields.io/badge/-ayyoubboulahri@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ayyoubboulahri@gmail.com)
+<img src="assets/room.svg" width="100%" alt="Pixel room: the window shows the weather in Paris, the monitor scrolls my latest commits, the shelf holds a book for each language I write" />
 
 </div>
+
+<sub>The window shows the weather in Paris right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write, next to my Break The Code trophy and a VR headset. It all redraws itself every three hours.</sub>
+
+[Portfolio](https://ayyoubboulahri.netlify.app) · [LinkedIn](https://www.linkedin.com/in/ayyoub-boulahri-4655141b9/) · [Email](mailto:ayyoubboulahri@gmail.com)
+
+<img src="assets/about.svg" width="100%" alt="About: Ayyoub Boulahri, software engineering student at ENIB and XR engineer apprentice at CEA-List" />
+
+<img src="assets/stats.svg" width="100%" alt="GitHub stats: contributions, pull requests, stars and best streak" />
 
 ---
 
 ### 🗺️ My Journey So Far
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="240" />
+🥽 **Now**: XR engineer apprentice at **CEA-List**, building digital twins on **NVIDIA Omniverse** with **XDE physics**, adding new XDE features, and using **MCP** for an agentic approach
 
-🔩 **Now** — Building **digital twins** at **CEA-List** with NVIDIA Omniverse & USD pipelines
+🧪 Built in-situ visualization for **HPC simulations** at **CEA** *(ParaView Catalyst · SENSEI · ADIOS2 · MPI)*
 
-🧪 Built in-situ visualization layers for **HPC simulations** at **CEA** *(ParaView Catalyst · SENSEI · ADIOS2 · MPI)*
+🕶️ Contributed to **MASCARET**, the multi-agent VR/AR framework, with its main developer Ronan Querrec at **CERV** *(Unity · Unreal Engine · SysML v2 · RAG)*
 
-🥽 Worked on the **MASCARET** project at **CERV**, VR/AR multi-agent simulations with SysMl V2 + RAG model
+🏆 1st place at **Break The Code** by Sopra Steria
 
-📱 Mobile dev at **MedYouln** with Flutter & Laravel
-
-<br clear="right"/>
+📱 Mobile development at **MedYouIn** with Flutter and Laravel
 
 ### 🔭 What's Next
 
+🤖 **BMO Companion**: a desktop friend with a local AI brain  
 🧠 Going deeper into **Isaac Sim & Isaac Lab** for robotics simulation  
-🛠️ Building **code visualization tools** and **AI-powered dev tools** on the side  
-🎯 Graduating from **ENIB** in 2027 — looking for what comes after
+🎯 Graduating from **ENIB** in 2027
 
 ---
 
