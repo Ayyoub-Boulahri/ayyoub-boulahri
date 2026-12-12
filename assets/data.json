@@ -1,26 +1,26 @@
 {
  "contrib": {
-  "contributions": 190,
+  "contributions": 191,
   "streak": 6
  },
  "github": {
   "avatar": "/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACgAKAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/ANe90+FfE9jH5SBhA5aXLZx/unisnxFf2Xha7uroSM8stvGsAC4LNlv0FdtqNq58Y2CqRxZS9eemMVxvjrThD4q0u6u40lWCyaUIo4yCB/X9KU1ZXFT1aRzP/CwPFglWVdJzHjOz7M+CPX1/Wu+8I+Io/FWltP5XlXETbJUXOM+2f5Vm23jGNdEku30u4EUbCM4Pr064q14Ftze+INXvbQLBazQwu6MoOXLMAcg+in86whJydrHXUioK9zoZtPhSVXuYSmRndt+bFJ9n0z/ntP8A9+x/jV3W86daXUizxSOkOVDrkD9a4f8A4SO+/wCnT/v1/wDXq3G27MfaIsaT4kS68XW8rXv2g/ZpgygfLH6Lk960PEV4brWIrmOMFYLVA+TnAYn+o/lXm+k6PfLd2cUUat5kchByV3gd88ZrqNUh1LTrMzk7IX8mOUd9uT1/Ej8jRN3jZk0U1JNE8esXT35H2ZTakgmIqNxwCPpius0C7tbGG6vZ1ESXGxY1X+6pPOPqTXnkmp31qCqmEIeMmP5vzrrPDHh8XOjH+15WeVpGkh8t/uxscgE9/wD69Y0bKd2deJblDlRznjHVP7S10yaVPuEmI3hVMMRn0HWsX7Bq3/PrJ/37f/Ct3xDoE+m+JH1G1BW1EIVW3fOG+vpWd/aN9/z8z/8AfZp1H7xz0qF46s9GsbO2tIUS3Qbol2Bm5bHpmsTXHnuYry0mgb7Hcps3IPmRuzD1+ntXQW335frWdqv/AB5j/fpX1N2rLQ8M1jWNdiupdLnKK8Z8vdGhy47EZ9a9n8DyXieFtPt5kdZ0hCyNL1UDOBj1xivIPFH/ACPJ/wCukP8AJa9w0H/j0k/D+VaTtZGdO7k7mpMsUkRjlUOp6huaqfYNO/59ovyqzN0NV6ysbXP/2Q==",
   "commits": [
+   "Pixel room profile README: live weather, latest commits, languages, about card and stats",
+   "Revise README with updated journey and skills",
+   "Revise README with new personal and professional details",
+   "Fix LinkedIn URL in README.md",
    "Show the video at the top of the README instead of the screenshot",
    "Add the BMO launch video to the README",
    "Add README with setup, deployment and security notes",
    "Add Netlify config, security headers and local dev server",
    "Restructure app into public/ with ES modules and harden input handling",
-   "Self-host pdf.js, pdf-lib and fonts instead of loading them from CDNs",
-   "Document web and desktop versions in README",
-   "Add Electron desktop app",
-   "Move web app into web/",
-   "Rename project to ClipNote"
+   "Self-host pdf.js, pdf-lib and fonts instead of loading them from CDNs"
   ],
   "followers": 1,
   "langs": [
-   "JavaScript",
    "Python",
+   "JavaScript",
    "Dart",
    "Java",
    "TypeScript",
