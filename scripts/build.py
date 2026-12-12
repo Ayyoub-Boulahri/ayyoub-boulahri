@@ -74,10 +74,25 @@ def fetch_github():
     except Exception:
         total_commits = None
 
+    # All projects, private ones included, needs a personal token (secret PROFILE_TOKEN, read-only).
+    # Without it only public repositories can be counted.
+    projects = user["public_repos"]
+    private_token = os.environ.get("PROFILE_TOKEN")
+    if private_token:
+        try:
+            req = urllib.request.Request("https://api.github.com/user", headers={
+                "Authorization": f"Bearer {private_token}", "User-Agent": "profile-readme-builder"})
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                me = json.loads(resp.read())
+            projects = me.get("public_repos", 0) + me.get("owned_private_repos", 0)
+        except Exception as e:
+            print(f"warning: private repository count failed ({e})")
+
     avatar = get(f"https://avatars.githubusercontent.com/u/{user['id']}?s=40", raw=True)
     return {
         "followers": user["followers"],
         "repos": user["public_repos"],
+        "projects": projects,
         "stars": sum(r["stargazers_count"] for r in own),
         "langs": langs,
         "commits": commits[:10],
@@ -407,15 +422,15 @@ def stats(data) -> str:
     items = [
         (short(gh.get("total_commits", 0) or 0), "COMMITS"),
         (short(contrib.get("contributions", 0)), "CONTRIBUTIONS"),
-        (short(gh.get("repos", 0)), "PROJECTS"),
-        (str(contrib.get("streak", 0)), "STREAK (DAYS)"),
+        (short(gh.get("projects", gh.get("repos", 0))), "PROJECTS"),
+        (str(contrib.get("streak", 0)), "BEST STREAK (DAYS)"),
     ]
     body = ""
     for i, (value, label) in enumerate(items):
         x = 32 + i * 192
         body += pixel_text(value, x, 30, 5, "#f0f6fc")
-        body += pixel_text(label, x, 82, 1.8, "#8b949e")
-    body += f'<text x="{CARD_W - 24}" y="112" text-anchor="end" font-family="{FONT_MONO}" font-size="10" fill="#6e7681">commits all time · projects on GitHub · contributions and best streak over the last year</text>'
+        body += pixel_text(label, x, 82, 1.6, "#8b949e")
+    body += f'<text x="{CARD_W - 24}" y="112" text-anchor="end" font-family="{FONT_MONO}" font-size="10" fill="#6e7681">commits all time · all projects · contributions and best streak over the last year</text>'
     return card(124, body, "GitHub stats: commits, contributions, projects and best streak")
 
 

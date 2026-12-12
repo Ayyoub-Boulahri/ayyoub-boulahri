@@ -28,9 +28,10 @@
    "PHP",
    "C++"
   ],
+  "projects": 25,
   "repos": 25,
   "stars": 25,
-  "total_commits": 308
+  "total_commits": 309
  },
  "weather": {
   "code": 3,
