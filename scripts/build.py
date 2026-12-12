@@ -423,15 +423,14 @@ def stats(data) -> str:
         (short(gh.get("total_commits", 0) or 0), "COMMITS"),
         (short(contrib.get("contributions", 0)), "CONTRIBUTIONS"),
         (short(gh.get("projects", gh.get("repos", 0))), "PROJECTS"),
-        (str(contrib.get("streak", 0)), "BEST STREAK (DAYS)"),
     ]
     body = ""
     for i, (value, label) in enumerate(items):
-        x = 32 + i * 192
+        x = 32 + i * 256
         body += pixel_text(value, x, 30, 5, "#f0f6fc")
         body += pixel_text(label, x, 82, 1.6, "#8b949e")
-    body += f'<text x="{CARD_W - 24}" y="112" text-anchor="end" font-family="{FONT_MONO}" font-size="10" fill="#6e7681">commits all time · all projects · contributions and best streak over the last year</text>'
-    return card(124, body, "GitHub stats: commits, contributions, projects and best streak")
+    body += f'<text x="{CARD_W - 24}" y="112" text-anchor="end" font-family="{FONT_MONO}" font-size="10" fill="#6e7681">commits all time · contributions over the last year · all projects</text>'
+    return card(124, body, "GitHub stats: commits, contributions and projects")
 
 
 def main():

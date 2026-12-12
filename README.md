@@ -10,7 +10,7 @@
 
 <img src="assets/about.svg" width="100%" alt="About: Ayyoub Boulahri, software engineering student at ENIB and XR engineer apprentice at CEA-List" />
 
-<img src="assets/stats.svg" width="100%" alt="GitHub stats: commits, contributions, projects and best streak" />
+<img src="assets/stats.svg" width="100%" alt="GitHub stats: commits, contributions and projects" />
 
 ---
 
