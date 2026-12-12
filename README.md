@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/room.svg?v=7a8448a0" width="100%" alt="Pixel room: the window shows the weather in Paris, the monitor scrolls my latest commits, the shelf holds a book for each language I write" />
+<img src="assets/room.svg?v=2069629c" width="100%" alt="Pixel room: the window shows the weather in Paris, the monitor scrolls my latest commits, the shelf holds a book for each language I write" />
 
 </div>
 
@@ -8,9 +8,9 @@
 
 [Portfolio](https://ayyoubboulahri.netlify.app) · [LinkedIn](https://www.linkedin.com/in/ayyoub-boulahri-4655141b9/) · [Email](mailto:ayyoubboulahri@gmail.com)
 
-<img src="assets/about.svg?v=c752e47f" width="100%" alt="About: Ayyoub Boulahri, software engineering student at ENIB and XR engineer apprentice at CEA-List" />
+<img src="assets/about.svg?v=c742546c" width="100%" alt="About: Ayyoub Boulahri, software engineering student at ENIB and XR engineer apprentice at CEA-List" />
 
-<img src="assets/stats.svg?v=34f1356a" width="100%" alt="GitHub stats: commits, contributions and projects" />
+<img src="assets/stats.svg?v=7fadc1ff" width="100%" alt="GitHub stats: commits, contributions and projects" />
 
 ---
 
