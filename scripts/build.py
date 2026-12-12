@@ -406,7 +406,7 @@ def about(data) -> str:
         "Software engineering student at ENIB and XR engineer apprentice",
         "at CEA-List: digital twins, VR/AR, simulation and AI.",
     ]
-    meta = f"Paris, France  ·  CEA-List | ENIB  ·  {gh.get('followers', 0)} follower{'' if gh.get('followers', 0) == 1 else 's'}  ·  {gh.get('repos', 0)} repositories"
+    meta = f"Paris, France  ·  CEA-List | ENIB  ·  {gh.get('followers', 0)} follower{'' if gh.get('followers', 0) == 1 else 's'}  ·  {gh.get('projects', gh.get('repos', 0))} projects"
     body = pixel_text("> ABOUT", 32, 30, 2, "#3fb950")
     body += f'<text x="32" y="86" font-family="{FONT_UI}" font-size="28" font-weight="700" fill="#f0f6fc">Ayyoub Boulahri</text>'
     for i, t in enumerate(lines):
@@ -444,12 +444,25 @@ def stats(data) -> str:
     return card(124, body, "GitHub stats: commits, contributions and projects")
 
 
+def bust_cache():
+    """GitHub's image proxy keeps old copies, so each image URL in the README carries a hash of its content."""
+    import hashlib
+
+    readme = ASSETS.parent / "README.md"
+    text = readme.read_text()
+    for name in ("room", "about", "stats"):
+        digest = hashlib.sha1((ASSETS / f"{name}.svg").read_bytes()).hexdigest()[:8]
+        text = re.sub(rf'src="assets/{name}\.svg(\?v=[0-9a-f]+)?"', f'src="assets/{name}.svg?v={digest}"', text)
+    readme.write_text(text)
+
+
 def main():
     ASSETS.mkdir(exist_ok=True)
     data = collect()
     (ASSETS / "room.svg").write_text(room(data))
     (ASSETS / "about.svg").write_text(about(data))
     (ASSETS / "stats.svg").write_text(stats(data))
+    bust_cache()
     print("weather", data.get("weather"), "| langs", data.get("github", {}).get("langs"), "| contrib", data.get("contrib"))
 
 
