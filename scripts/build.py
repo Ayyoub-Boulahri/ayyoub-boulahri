@@ -80,13 +80,24 @@ def fetch_github():
     private_token = os.environ.get("PROFILE_TOKEN")
     if private_token:
         try:
-            req = urllib.request.Request("https://api.github.com/user", headers={
-                "Authorization": f"Bearer {private_token}", "User-Agent": "profile-readme-builder"})
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                me = json.loads(resp.read())
-            projects = me.get("public_repos", 0) + me.get("owned_private_repos", 0)
+            names, page = set(), 1
+            while True:
+                req = urllib.request.Request(
+                    f"https://api.github.com/user/repos?visibility=all&affiliation=owner&per_page=100&page={page}",
+                    headers={"Authorization": f"Bearer {private_token}", "User-Agent": "profile-readme-builder",
+                             "Accept": "application/vnd.github+json"})
+                with urllib.request.urlopen(req, timeout=20) as resp:
+                    batch = json.loads(resp.read())
+                names.update(r["full_name"] for r in batch)
+                if len(batch) < 100:
+                    break
+                page += 1
+            print(f"projects: {len(names)} with the token ({sum(1 for _ in names)} owned)")
+            projects = max(projects, len(names))
         except Exception as e:
             print(f"warning: private repository count failed ({e})")
+    else:
+        print("projects: no PROFILE_TOKEN, counting public repositories only")
 
     avatar = get(f"https://avatars.githubusercontent.com/u/{user['id']}?s=40", raw=True)
     return {
