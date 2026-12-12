@@ -28,12 +28,12 @@
    "PHP",
    "C++"
   ],
-  "prs": 4,
   "repos": 25,
-  "stars": 25
+  "stars": 25,
+  "total_commits": 308
  },
  "weather": {
-  "code": 2,
+  "code": 3,
   "day": true,
   "temp": 5
  }

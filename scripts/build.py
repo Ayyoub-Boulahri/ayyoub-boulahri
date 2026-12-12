@@ -70,9 +70,9 @@ def fetch_github():
             continue
 
     try:
-        prs = get(f"https://api.github.com/search/issues?q=author:{USER}+type:pr")["total_count"]
+        total_commits = get(f"https://api.github.com/search/commits?q=author:{USER}")["total_count"]
     except Exception:
-        prs = None
+        total_commits = None
 
     avatar = get(f"https://avatars.githubusercontent.com/u/{user['id']}?s=40", raw=True)
     return {
@@ -81,7 +81,7 @@ def fetch_github():
         "stars": sum(r["stargazers_count"] for r in own),
         "langs": langs,
         "commits": commits[:10],
-        "prs": prs,
+        "total_commits": total_commits,
         "avatar": base64.b64encode(avatar).decode(),
     }
 
@@ -118,8 +118,8 @@ def collect():
         except Exception as e:  # keep the last good values
             print(f"warning: {name} failed ({e}); using cached values")
     gh = data.get("github", {})
-    if gh.get("prs") is None:
-        gh["prs"] = cache.get("github", {}).get("prs", 0)
+    if gh.get("total_commits") is None:
+        gh["total_commits"] = cache.get("github", {}).get("total_commits", 0)
     CACHE.write_text(json.dumps({k: v for k, v in data.items()}, indent=1, sort_keys=True))
     return data
 
@@ -405,18 +405,18 @@ def short(n: int) -> str:
 def stats(data) -> str:
     gh, contrib = data.get("github", {}), data.get("contrib", {})
     items = [
+        (short(gh.get("total_commits", 0) or 0), "COMMITS"),
         (short(contrib.get("contributions", 0)), "CONTRIBUTIONS"),
-        (short(gh.get("prs", 0) or 0), "PULL REQUESTS"),
-        (short(gh.get("stars", 0)), "STARS"),
-        (f"{contrib.get('streak', 0)}D", "BEST STREAK"),
+        (short(gh.get("repos", 0)), "PROJECTS"),
+        (str(contrib.get("streak", 0)), "STREAK (DAYS)"),
     ]
     body = ""
     for i, (value, label) in enumerate(items):
         x = 32 + i * 192
         body += pixel_text(value, x, 30, 5, "#f0f6fc")
         body += pixel_text(label, x, 82, 1.8, "#8b949e")
-    body += f'<text x="{CARD_W - 24}" y="112" text-anchor="end" font-family="{FONT_MONO}" font-size="10" fill="#6e7681">contributions and streak over the last year</text>'
-    return card(124, body, "GitHub stats")
+    body += f'<text x="{CARD_W - 24}" y="112" text-anchor="end" font-family="{FONT_MONO}" font-size="10" fill="#6e7681">commits all time · projects on GitHub · contributions and best streak over the last year</text>'
+    return card(124, body, "GitHub stats: commits, contributions, projects and best streak")
 
 
 def main():
