@@ -1,6 +1,6 @@
 {
  "contrib": {
-  "contributions": 184,
+  "contributions": 177,
   "streak": 6
  },
  "github": {
@@ -10,12 +10,12 @@
    "Workflow: one run at a time, rebase before pushing, newer actions",
    "Projects: list repositories with the token instead of reading the private count",
    "Stats: keep commits, contributions and projects",
-   "HTML Client Test",
-   "ECG server",
-   "Add README.md",
-   "add .gitignore \u2014 exclude data and processed files",
    "Show the video at the top of the README instead of the screenshot",
-   "Add the BMO launch video to the README"
+   "Add the BMO launch video to the README",
+   "Add README with setup, deployment and security notes",
+   "Add Netlify config, security headers and local dev server",
+   "Restructure app into public/ with ES modules and harden input handling",
+   "Self-host pdf.js, pdf-lib and fonts instead of loading them from CDNs"
   ],
   "followers": 1,
   "langs": [
@@ -29,12 +29,12 @@
    "C++"
   ],
   "projects": 36,
-  "repos": 26,
-  "stars": 25,
-  "total_commits": 320
+  "repos": 25,
+  "stars": 26,
+  "total_commits": 314
  },
  "weather": {
-  "code": 3,
+  "code": 2,
   "day": true,
   "temp": 12
  }
