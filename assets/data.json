@@ -35,7 +35,7 @@
  },
  "weather": {
   "code": 3,
-  "day": true,
-  "temp": 12
+  "day": false,
+  "temp": 10
  }
 }
