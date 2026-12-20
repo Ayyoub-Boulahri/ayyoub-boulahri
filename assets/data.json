@@ -1,6 +1,6 @@
 {
  "contrib": {
-  "contributions": 201,
+  "contributions": 181,
   "streak": 9
  },
  "github": {
@@ -34,8 +34,8 @@
   "total_commits": 335
  },
  "weather": {
-  "code": 3,
+  "code": 80,
   "day": false,
-  "temp": 10
+  "temp": 9
  }
 }
