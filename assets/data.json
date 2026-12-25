@@ -34,8 +34,8 @@
   "total_commits": 340
  },
  "weather": {
-  "code": 3,
-  "day": true,
+  "code": 61,
+  "day": false,
   "temp": 11
  }
 }
