@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/room.svg?v=0e315d2f" width="100%" alt="Pixel room: the window shows the weather in Paris, the monitor scrolls my latest commits, the shelf holds a book for each language I write" />
+<img src="assets/room.svg?v=90e1549e" width="100%" alt="Pixel room: the window shows the weather in Paris, the monitor scrolls my latest commits, the shelf holds a book for each language I write" />
 
 </div>
 
