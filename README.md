@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/room.svg?v=b112f965" width="100%" alt="Pixel room: the window shows the weather in Paris, the monitor scrolls my latest commits, the shelf holds a book for each language I write" />
+<img src="assets/room.svg?v=598a304a" width="100%" alt="Pixel room: the window shows the weather in Paris, the monitor scrolls my latest commits, the shelf holds a book for each language I write" />
 
 </div>
 
@@ -10,7 +10,7 @@
 
 <img src="assets/about.svg?v=12125ad2" width="100%" alt="About: Ayyoub Boulahri, software engineering student at ENIB and XR engineer apprentice at CEA-List" />
 
-<img src="assets/stats.svg?v=638f58f8" width="100%" alt="GitHub stats: commits, contributions and projects" />
+<img src="assets/stats.svg?v=4dbfe430" width="100%" alt="GitHub stats: commits, contributions and projects" />
 
 ---
 
